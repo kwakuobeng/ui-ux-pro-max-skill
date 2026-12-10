@@ -117,9 +117,4 @@ Python 3.x (no external dependencies required)
 
 ## Git Workflow
 
-Never push directly to `main`. Always:
-
-1. Create a new branch: `git checkout -b feat/...` or `fix/...`
-2. Commit changes
-3. Push branch: `git push -u origin <branch>`
-4. Create PR: `gh pr create`
+Use a feature branch and PR when they materially help review or coordination. In this account’s repositories, direct pushes and merges are authorized when the active task calls for them; no feature-branch-only or PR-only rule applies. For contributions to upstream repositories, follow that project’s policy. Before pushing, inspect the current branch and remote state, avoid overwriting concurrent work, and run the relevant checks for the task.
